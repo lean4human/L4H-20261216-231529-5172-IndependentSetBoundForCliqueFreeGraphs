@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-231529-5172-IndependentSetBoundForCliqueFreeGraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4f4d8d7cb33b157a6f6f627dbb3f180cd23ae2b10ad5819ed918aeb561ba07ec",
+      "source": {
+        "revision": "dece85f099250193877715e31b3ac41d0f17362e",
+        "path": "README.md",
+        "sha256": "a78938db70a9e26da716d36c9cbf2618f7d2b3c38ee680d0445b2c5d3a1612ff",
+        "authors": [
+          "Miklós Ajtai",
+          "Paul Erdős",
+          "János Komlós",
+          "Endre Szemerédi"
+        ],
+        "locator": "Printed page 314, Section 1, inequality (3) and the sentence introducing it. Printed page 313, Section 0, gives the average-degree and logarithm conventions.",
+        "prior_credit": "Ajtai, Erdős, Komlós and Szemerédi posed the fixed-clique conjecture and proved a weaker bound with an iterated logarithm. Ajtai, Komlós and Szemerédi established the conjectured order for triangle-free graphs. Shearer obtained a stronger lower bound for regular graphs of large degree. Alon obtained the conjectured order under a bound on the chromatic number of each vertex neighborhood."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed integer $r\\ge 2$, does there exist a real constant $c_r>0$, depending only on $r$, such that every $K_r$-free graph $G$ on $n$ vertices with average degree $t\\ge 1$ contains an independent set $I$ with $$|I|\\ge c_r\\,n\\,\\frac{\\log t}{t}\\,?$$",
+          "title": "Erdős Problem 802 on independent sets in graphs with a fixed forbidden clique",
+          "value": "The formal statement makes explicit the proposed logarithmic gain over the general independence bound and requires a constant that works for every graph with the same forbidden clique size."
+        },
+        "zh": {
+          "statement": "对每个固定的整数 $r\\ge 2$，是否存在只依赖于 $r$ 的实常数 $c_r>0$，使得任意有 $n$ 个顶点、平均度为 $t\\ge 1$ 的无 $K_r$ 图 $G$ 都含有一个独立集 $I$，满足 $$|I|\\ge c_r\\,n\\,\\frac{\\log t}{t}\\,?$$",
+          "title": "Erdős 第 802 题：禁固定大小团的图的独立集下界",
+          "value": "形式化命题明确了猜想相对于一般独立数下界所要求的对数增益，并要求同一团大小对应的常数对所有符合条件的图统一适用。"
+        }
+      }
+    }
+  }
 }
